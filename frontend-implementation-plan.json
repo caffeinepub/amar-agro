@@ -1,0 +1,70 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Ensure full public deployment of Amar Agro website",
+  "requirements": [
+    {
+      "id": "REQ-21",
+      "summary": "Ensure the Amar Agro website is fully built and deployed so it is publicly accessible with all assets loading correctly and no blocked pages",
+      "acceptanceCriteria": [
+        "The site loads without errors on the public canister URL",
+        "All frontend routes (homepage, product catalog, admin) render correctly",
+        "Backend product API is reachable from the deployed frontend",
+        "Static assets including logo, hero banner, and product images load successfully",
+        "No under-construction or access-blocked pages are shown to public visitors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Verify all routes (/ for HomePage and /admin for AdminPage) are properly configured and publicly accessible without authentication gates on the routing level. Ensure CartDrawer is rendered and cart state flows correctly to all pages."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Verify Hero component, CategoryTabs, and ProductGrid render correctly with proper backend data fetching via useAllProductsQuery. Ensure all public visitors can browse products without any access restrictions or under-construction states."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Verify the hero banner image references the correct workspace path frontend/public/assets/generated/hero-banner.dim_1400x600.png and loads successfully. Ensure CTA buttons for Shop Now and View Catalog work correctly with smooth scrolling."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Verify the logo image references the correct workspace path (frontend/public/assets/generated/amar-agro-logo.dim_256x256.png or frontend/public/assets/generated/amar-agro-logo.dim_400x400.png) and loads successfully. Ensure all navigation links work correctly and the cart icon displays the correct item count."
+        },
+        {
+          "path": "frontend/src/components/ProductGrid.tsx",
+          "operation": "modify",
+          "description": "Verify ProductCard components render with product images loading from the backend-provided imageFilename field. Ensure the grid displays correctly with skeleton loaders during fetch and shows an empty state message when no products exist."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Verify product images load correctly, with fallback to frontend/public/assets/generated/product-placeholder.dim_400x400.png if imageFilename is missing or fails to load. Ensure add-to-cart functionality works and the button reflects current cart quantity."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Verify all TanStack Query hooks (useAllProductsQuery, useProductsByCategoryQuery, useAddProductMutation, useEditProductMutation, useRemoveProductMutation) correctly connect to the backend actor and handle loading, error, and success states. Ensure the backend API is reachable from the deployed frontend."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Verify all meta tags, Open Graph tags, Twitter cards, and JSON-LD structured data are correct for public deployment. Ensure the canonical URL matches the deployed canister URL and all SEO elements are properly configured for search engine indexing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Verify global styles, Tailwind directives, and CSS custom properties for the Amar Agro brand palette are correctly applied. Ensure Google Fonts load successfully and all theme colors render correctly in both light and dark modes."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Verify Tailwind configuration with Amar Agro brand colors, custom fonts, and plugins is correctly set up and generates the expected utility classes for the deployed site."
+        }
+      ]
+    }
+  ]
+}

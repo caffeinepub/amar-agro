@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Ensure full public deployment of Amar Agro website",
+  "projectName": "Amar Agro",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-21",
+      "text": "Ensure the Amar Agro website is fully built and deployed so it is publicly accessible. All frontend assets (HTML, CSS, JS, images) must be served correctly, and the backend canister must be live and reachable. No pages should be blocked or show an under-construction state to public visitors.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "ha kese bhi karo website ko publice karo jaldiiiiiiiiii hi"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The site loads without errors on the public canister URL",
+        "All frontend routes (homepage, product catalog, admin) render correctly",
+        "Backend product API is reachable from the deployed frontend",
+        "Static assets including logo, hero banner, and product images load successfully",
+        "No under-construction or access-blocked pages are shown to public visitors"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not alter existing product data or backend schema",
+    "Do not modify files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Adding new features or pages",
+    "Changing the visual design or theme",
+    "Backend authentication or Internet Identity integration"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 17,
+  "summary": "Premium agriculture products e-commerce website for 'Amar Agro'. Features product listings for agricultural products with a premium, cohesive theme including matching design, text, fonts, and overall look. SEO optimization being added for Google search visibility with meta tags, keywords, sitemap, robots.txt, and structured data.",
+  "architectural_notes": [
+    "Brand name: Amar Agro — use consistently across site",
+    "Site purpose: Agricultural products e-commerce/sales",
+    "Design requirement: Premium look with cohesive theme, fonts, and text styling throughout",
+    "Contact details: email=amaragrobotad@yahoo.in, phone=9979050060, address=Gujarat, Botad 364710",
+    "Admin panel requires login authentication (username + password) before access",
+    "SEO: Add meta tags, sitemap.xml, robots.txt, and JSON-LD structured data targeting keywords: amar agro, agro products botad, gujarat agricultural products"
+  ],
+  "known_issues": [
+    "Admin login with credentials amaragro1144/amar@1144 returns 'invalid username or password' error even when correct credentials are entered"
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-hero-landing-section-on-the-homepage-with-the-amar-agro-brand-name-prominently-displayed-a-tagline-about-fresh-and-premium-agricultural-products-and-a-call-to-action-button-that-scrolls-to-the-product-catalog",
+      "title": "Build a Hero / Landing section on the homepage with the 'Amar Agro' brand name prominently displayed, a tagline about fresh and premium agricultural products, and a call-to-action button that scrolls to the product catalog.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-product-catalog-page-that-fetches-all-products-from-the-backend-and-displays-them-in-a-responsive-grid-each-product-card-must-show-product-image-name-category-badge-price-with-unit-stock-status-and-an-add-to-cart-button",
+      "title": "Build a product catalog page that fetches all products from the backend and displays them in a responsive grid. Each product card must show: product image, name, category badge, price with unit, stock status, and an 'Add to Cart' button.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-category-filter-tabs-above-the-product-grid-so-users-can-filter-by-category-e-g-seeds-fertilizers-pesticides-tools-grains-all-is-the-default-selected-tab",
+      "title": "Implement category filter tabs above the product grid so users can filter by category (e.g., Seeds, Fertilizers, Pesticides, Tools, Grains). 'All' is the default selected tab.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-panel-slide-in-drawer-that-shows-selected-products-quantities-per-item-totals-and-an-overall-order-total-users-can-increase-decrease-quantity-or-remove-items-include-a-place-order-button-shows-a-success-confirmation-message-no-payment-integration-needed",
+      "title": "Implement a shopping cart panel (slide-in drawer) that shows selected products, quantities, per-item totals, and an overall order total. Users can increase/decrease quantity or remove items. Include a 'Place Order' button (shows a success confirmation message; no payment integration needed).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-simple-admin-panel-accessible-via-a-hidden-admin-route-to-add-edit-and-delete-products-no-authentication-is-required-for-the-initial-build",
+      "title": "Build a simple admin panel (accessible via a hidden /admin route) to add, edit, and delete products. No authentication is required for the initial build.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-premium-nature-inspired-visual-theme-throughout-the-entire-site-use-a-rich-earthy-green-and-golden-wheat-palette-2d5016-deep-forest-green-8b6914-golden-wheat-f5f0e8-warm-cream-background-1a1a1a-near-black-text-use-a-bold-serif-font-e-g-playfair-display-for-headings-and-a-clean-sans-serif-e-g-inter-for-body-text-include-subtle-leaf-grain-decorative-motifs-generous-whitespace-premium-card-shadows-and-smooth-hover-transitions-the-overall-feel-should-be-high-end-trustworthy-and-agricultural",
+      "title": "Apply a premium, nature-inspired visual theme throughout the entire site. Use a rich earthy green and golden wheat palette (#2D5016 deep forest green, #8B6914 golden wheat, #F5F0E8 warm cream background, #1A1A1A near-black text). Use a bold serif font (e.g., Playfair Display) for headings and a clean sans-serif (e.g., Inter) for body text. Include subtle leaf/grain decorative motifs, generous whitespace, premium card shadows, and smooth hover transitions. The overall feel should be high-end, trustworthy, and agricultural.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-sticky-top-navigation-bar-with-the-amar-agro-logo-name-on-the-left-navigation-links-home-products-about-contact-in-the-center-and-the-cart-icon-with-item-count-on-the-right-on-mobile-collapse-navigation-into-a-hamburger-menu",
+      "title": "Add a sticky top navigation bar with the Amar Agro logo/name on the left, navigation links (Home, Products, About, Contact) in the center, and the cart icon with item count on the right. On mobile, collapse navigation into a hamburger menu.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-with-the-amar-agro-brand-name-a-short-tagline-quick-links-to-product-categories-and-contact-info-phone-email-address-placeholders",
+      "title": "Add a footer with the Amar Agro brand name, a short tagline, quick links to product categories, and contact info (phone, email, address placeholders).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-static-images-hero-banner-product-placeholder-logo-from-the-frontend-public-assets-generated-directory",
+      "title": "Render all generated static images (hero banner, product placeholder, logo) from the frontend/public/assets/generated directory.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-component-to-display-the-real-contact-details-email-amaragrobotad-yahoo-in-phone-9979050060-and-address-botad-gujarat-364710-replace-any-placeholder-contact-information-currently-shown-in-the-footer-with-these-exact-values",
+      "title": "Update the Footer component to display the real contact details: email 'amaragrobotad@yahoo.in', phone '9979050060', and address 'Botad, Gujarat - 364710'. Replace any placeholder contact information currently shown in the footer with these exact values.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-amar-agro-logo-in-the-navbar-and-anywhere-else-the-logo-appears-on-the-site-with-the-uploaded-logo-image-a-green-triangle-a-shape-with-a-cotton-flower-illustration-inside-and-bold-red-amar-agro-text-beneath-it-save-the-logo-as-a-static-asset-and-render-it-from-frontend-public-assets-generated",
+      "title": "Replace the current Amar Agro logo in the Navbar (and anywhere else the logo appears on the site) with the uploaded logo image — a green triangle 'A' shape with a cotton flower illustration inside and bold red 'AMAR AGRO' text beneath it. Save the logo as a static asset and render it from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-hardcoded-username-and-password-login-gate-to-the-admin-panel-admin-route-the-admin-page-must-show-a-login-form-username-password-fields-before-granting-access-only-after-entering-the-correct-credentials-should-the-user-be-able-to-view-and-manage-products-add-edit-delete-the-credentials-should-be-configurable-as-constants-in-the-frontend-code-no-backend-authentication-is-needed-this-is-a-frontend-only-access-control",
+      "title": "Add a hardcoded username and password login gate to the Admin Panel (/admin route). The admin page must show a login form (username + password fields) before granting access. Only after entering the correct credentials should the user be able to view and manage products (add, edit, delete). The credentials should be configurable as constants in the frontend code. No backend authentication is needed — this is a frontend-only access control.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-change-credentials-section-in-the-admin-panel-accessible-only-after-login-that-allows-the-admin-to-update-the-username-and-or-password-used-to-log-in-the-new-credentials-must-be-persisted-in-localstorage-so-they-survive-page-reloads-on-next-login-the-updated-credentials-must-be-accepted-provide-a-form-with-fields-for-current-password-for-verification-new-username-and-new-password-along-with-a-confirmation-field-for-the-new-password",
+      "title": "Add a 'Change Credentials' section in the Admin Panel (accessible only after login) that allows the admin to update the username and/or password used to log in. The new credentials must be persisted in localStorage so they survive page reloads. On next login, the updated credentials must be accepted. Provide a form with fields for current password (for verification), new username, and new password, along with a confirmation field for the new password.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-admin-login-credential-validation-logic-in-frontend-src-config-adminauth-ts-and-frontend-src-hooks-useadminauth-ts-so-that-entering-the-correct-username-amaragro1144-and-password-amar-1144-or-any-previously-saved-credentials-from-localstorage-successfully-authenticates-the-admin-and-grants-access-to-the-admin-panel-the-bug-causes-valid-credentials-to-be-rejected-with-invalid-username-or-password-ensure-the-hardcoded-defaults-are-exactly-amaragro1144-amar-1144-that-localstorage-persisted-credentials-are-read-and-compared-correctly-case-sensitive-trimmed-of-whitespace-and-that-the-comparison-logic-does-not-incorrectly-reject-matching-credentials",
+      "title": "Fix the admin login credential validation logic in `frontend/src/config/adminAuth.ts` and `frontend/src/hooks/useAdminAuth.ts` so that entering the correct username `amaragro1144` and password `amar@1144` (or any previously saved credentials from localStorage) successfully authenticates the admin and grants access to the admin panel. The bug causes valid credentials to be rejected with 'Invalid username or password'. Ensure the hardcoded defaults are exactly `amaragro1144` / `amar@1144`, that localStorage-persisted credentials are read and compared correctly (case-sensitive, trimmed of whitespace), and that the comparison logic does not incorrectly reject matching credentials.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-frontend-index-html-to-include-comprehensive-seo-meta-tags-set-the-page-title-to-amar-agro-premium-agricultural-products-botad-gujarat-add-a-meta-name-description-with-content-about-amar-agro-being-a-premium-agricultural-products-supplier-in-botad-gujarat-add-meta-name-keywords-covering-amar-agro-agro-products-gujarat-agricultural-products-botad-agro-amar-agro-botad-seeds-fertilizers-pesticides-tools-grains-gujarat-add-open-graph-tags-og-title-og-description-og-type-og-url-and-a-canonical-link-tag",
+      "title": "Update frontend/index.html to include comprehensive SEO meta tags: set the page <title> to 'Amar Agro - Premium Agricultural Products | Botad, Gujarat', add a <meta name='description'> with content about Amar Agro being a premium agricultural products supplier in Botad, Gujarat, add <meta name='keywords'> covering 'amar agro, agro products, gujarat agricultural products, botad agro, amar agro botad, seeds fertilizers pesticides tools grains gujarat', add Open Graph tags (og:title, og:description, og:type, og:url) and a canonical link tag.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-public-sitemap-xml-file-that-lists-the-main-pages-of-the-amar-agro-site-homepage-and-product-catalog-products-with-lastmod-changefreq-and-priority-values-appropriate-for-an-e-commerce-product-catalog",
+      "title": "Create a public/sitemap.xml file that lists the main pages of the Amar Agro site (homepage '/' and product catalog '/#products') with lastmod, changefreq, and priority values appropriate for an e-commerce product catalog.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-public-robots-txt-file-that-allows-all-search-engine-crawlers-to-index-the-site-and-references-the-sitemap-xml-location",
+      "title": "Create a public/robots.txt file that allows all search engine crawlers to index the site and references the sitemap.xml location.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-json-ld-structured-data-schema-org-in-frontend-index-html-inside-a-script-type-application-ld-json-tag-include-a-localbusiness-schema-with-name-amar-agro-description-about-premium-agricultural-products-address-botad-gujarat-364710-telephone-9979050060-email-amaragrobotad-yahoo-in-and-business-category-agricultural-supply-store",
+      "title": "Add JSON-LD structured data (schema.org) in frontend/index.html inside a <script type='application/ld+json'> tag. Include a LocalBusiness schema with: name 'Amar Agro', description about premium agricultural products, address (Botad, Gujarat - 364710), telephone '9979050060', email 'amaragrobotad@yahoo.in', and business category 'Agricultural Supply Store'.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-amar-agro-website-is-fully-built-and-deployed-so-it-is-publicly-accessible-all-frontend-assets-html-css-js-images-must-be-served-correctly-and-the-backend-canister-must-be-live-and-reachable-no-pages-should-be-blocked-or-show-an-under-construction-state-to-public-visitors",
+      "title": "Ensure the Amar Agro website is fully built and deployed so it is publicly accessible. All frontend assets (HTML, CSS, JS, images) must be served correctly, and the backend canister must be live and reachable. No pages should be blocked or show an under-construction state to public visitors.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Agriculture products listing/sale pages",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Premium cohesive theme with matching design, fonts, and text styling",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create a backend data model and API for agricultural products. Each product must have: id, name, category, description, price, unit (e.g., kg, liter, bag), stock quantity, and an image filename. Provide query functions to list all products, filter by category, and get a single product by id. Provide update functions to add, edit, and remove products.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Update footer/contact info with real details: email amaragrobotad@yahoo.in, phone 9979050060, address Gujarat Botad 364710",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add login with username/password to admin panel so only authorized users can access and manage products",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Allow admin credentials (username and password) to be customizable/changeable by the user",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add SEO optimization: meta tags (title, description), keywords for 'amar agro'/'agro products'/'gujarat agricultural products', sitemap.xml, robots.txt, and structured data (JSON-LD) so the site ranks on Google searches for Amar Agro and related terms",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Ensure the Amar Agro website is fully deployed and publicly accessible on the Internet Computer network. Verify that all frontend assets (HTML, CSS, JS, images) and backend canister are live and reachable via the public canister URL. No access restrictions or under-construction pages should block public visitors.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Amar Agro",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

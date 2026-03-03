@@ -1,0 +1,32 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-ensure-the-amar-agro-website-is-fully-built-and-deployed-so-it-is-publicly-accessible-all-frontend-assets-html-css-js-images-must-be-served-correctly-and-the-backend-canister-must-be-live-and-reachable-no-pages-should-be-blocked-or-show-an-under-construction-state-to-public-visitors",
+      "featureTitle": "Ensure the Amar Agro website is fully built and deployed so it is publicly accessible. All frontend assets (HTML, CSS, JS, images) must be served correctly, and the backend canister must be live and reachable. No pages should be blocked or show an under-construction state to public visitors.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/components/ProductGrid.tsx",
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/index.css",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow admin panel from indexing
+Disallow: /admin
+
+# Sitemap location
+Sitemap: https://amaragro.com/sitemap.xml
+
+# Crawl-delay (optional, be polite to crawlers)
+Crawl-delay: 10
